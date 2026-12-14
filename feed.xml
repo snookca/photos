@@ -4,12 +4,30 @@
   <subtitle>My adventures in photography.</subtitle>
   <link href="https://photos.snook.ca/feed.xml" rel="self"/>
   <link href="https://photos.snook.ca/"/>
-  <updated>2025-03-26T00:00:00Z</updated>
+  <updated>2026-12-13T00:00:00Z</updated>
   <id>https://photos.snook.ca/</id>
   <author>
     <name>Jonathan Snook</name>
     <email>jonathan@snook.ca</email>
   </author>
+  <entry>
+    <title>Arc de Triomphe</title>
+    <link href="https://photos.snook.ca/photo/arc/"/>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <id>https://photos.snook.ca/photo/arc/</id>
+    <content xml:lang="en" type="html">
+
+      &lt;img src="/img/2025/arc.jpeg"&gt;
+      &lt;p&gt;Paris, France&lt;/p&gt;
+      &lt;p&gt;Was in Paris with my son, hitting up various landmarks—most of which we had already been to on a previous trip when he was younger. We stood at the edge of the roundabout, which seemed rather quiet at this time. I took a long exposure with the iPhone to blur out the presence of the few cars buzzing their way past, then skewed the photo to straighten the lines (which I always try to do after guidance from a professional photographer).&lt;/p&gt;
+
+
+      &lt;p&gt;&#160;&lt;/p&gt;
+      &lt;small&gt;Full photo metadata available on the site.&lt;/small&gt;
+      &lt;hr/&gt;
+      &lt;a href="mailto:photos@snk.ms"&gt;Reply via email&lt;/a&gt;. I'd enjoy hearing from you.
+    </content>
+  </entry>
   <entry>
     <title>Louvre</title>
     <link href="https://photos.snook.ca/photo/louvre/"/>
